@@ -1,0 +1,71 @@
+﻿{
+  "client_id": "lakeshore_people_academy",
+  "project_key": "workshop_desk",
+  "project_name": "Nest Workshop Desk",
+  "niche_label": "HR & Leadership Workshops",
+  "tagline": "Fill your workshops and never miss an enquiry.",
+  "demo_client": {
+    "name": "Lakeshore People Academy",
+    "city": "Toronto, ON",
+    "contact_email": "ops@lakeshorepeople.example.ca",
+    "transfer_phone": "+14165550148",
+    "timezone": "America/Toronto"
+  },
+  "branding": {
+    "primary_color": "#0F3D3E",
+    "accent_color": "#D97706",
+    "surface_color": "#F8FAFC",
+    "voice_persona": "Warm, clear, helpful Canadian workshop coordinator"
+  },
+  "supported_languages": ["en-CA"],
+  "compliance": {
+    "ai_disclosure_required": true,
+    "recording_consent_required": true,
+    "forbidden_voice_fields": ["sin", "credit_card", "passport_number", "health_card"],
+    "outbound_requires_existing_relationship": true,
+    "escalation_rules": [
+      "Corporate group of 10 or more attendees -> route to trainer or discovery call",
+      "Refund or policy exception request -> explain policy from docs and offer trainer handoff"
+    ]
+  },
+  "intake_fields": [
+    { "key": "program_interest", "label": "Workshop / Program", "type": "string", "required": true },
+    { "key": "preferred_date", "label": "Preferred Cohort Date", "type": "string", "required": false },
+    { "key": "attendee_count", "label": "Number of Seats", "type": "number", "required": true },
+    { "key": "role_in_org", "label": "Role / Title", "type": "string", "required": false },
+    { "key": "goals", "label": "Learning Goals", "type": "string", "required": false }
+  ],
+  "enabled_tools": [
+    "search_company_docs",
+    "list_upcoming_workshops",
+    "register_attendee",
+    "send_payment_link",
+    "add_to_waitlist",
+    "book_discovery_call",
+    "transfer_to_trainer"
+  ],
+  "demo_docs": [
+    "01_workshop_catalogue_2027.md",
+    "02_registration_refund_policy.md",
+    "03_corporate_training_packages.md",
+    "04_venue_virtual_joining_guide.md",
+    "05_faq.md",
+    "06_trainer_bios.md"
+  ],
+  "email_config": {
+    "session_report_enabled": true,
+    "urgent_alert_enabled": true,
+    "daily_digest_time": "07:00",
+    "weekly_summary_day": "MON",
+    "weekly_summary_time": "08:00",
+    "monthly_report_day": 1,
+    "include_transcript_in_email": true
+  },
+  "dashboard_widgets": [
+    "live_call_board",
+    "workshop_seat_counters",
+    "recent_registrations",
+    "corporate_leads",
+    "unanswered_doc_questions"
+  ]
+}

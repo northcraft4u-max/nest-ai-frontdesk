@@ -1,0 +1,14 @@
+[project]
+name = "nest-agent-worker"
+version = "0.1.0"
+description = "Shared LiveKit voice and multimodal agent worker for Nest AI Front Desk"
+requires-python = ">=3.11"
+dependencies = [
+    "livekit>=1.0.2",
+    "livekit-agents>=1.0.20",
+    "livekit-plugins-openai>=1.0.20",
+    "livekit-plugins-google>=1.0.20",
+    "livekit-plugins-silero>=1.0.20",
+    "python-dotenv>=1.0.1",
+    "httpx>=0.28.1"
+]
